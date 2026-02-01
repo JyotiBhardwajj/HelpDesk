@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>HelpDesk IIITA</title>
+  <title>HelpDesk JSSATE</title>
   <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
   <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
   <link rel="icon" href="assets/icon.gif" type="image/x-icon">
@@ -48,7 +48,7 @@
       color: #FFFFFF;
       background-size: cover;
       background-repeat: no-repeat;
-      background-image: url("assets/loginBG.jpeg");
+      background-image: url("assets/loginBG.jpg");
       overflow: hidden;
     }
     .box-form .left .overlay {
@@ -138,7 +138,7 @@
   <div class="left">
     <div class="overlay">
       <h1>HELP DESK</h1>
-      <p>INDIAN INSTITUTE OF INFORMATION TECHNOLOGY &COPY; 2024</p>
+      <p>JSS ACADEMY OF TECHNICAL EDUCATION &COPY; 2024</p>
     </div>
   </div>
   
@@ -150,7 +150,7 @@
   // Check if form is submitted
   if ($_SERVER["REQUEST_METHOD"] == "POST") {
       // Connect to MySQL database
-      $conn = new mysqli("localhost", "root", "", "test0");
+      $conn = new mysqli("localhost", "root", "Aashish@123", "narzicopied");
       // Check connection
       if ($conn->connect_error) {
           die("Connection failed: " . $conn->connect_error);

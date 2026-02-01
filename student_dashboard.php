@@ -12,7 +12,7 @@ if (!isset($_SESSION['userID'])) {
 // Check if form is submitted
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // Connect to MySQL database
-    $conn = new mysqli("localhost", "root", "", "test0");
+    $conn = new mysqli("localhost", "root", "Aashish@123", "narzicopied");
 
     // Check connection
     if ($conn->connect_error) {

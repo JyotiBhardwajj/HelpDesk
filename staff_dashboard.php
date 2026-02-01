@@ -9,7 +9,7 @@ if (!isset($_SESSION['userID']) || $_SESSION['role'] !== 'staff') {
 }
 
 // Connect to MySQL database
-$conn = new mysqli("localhost", "root", "", "test0");
+$conn = new mysqli("localhost", "root", "Aashish@123", "narzicopied");
 
 // Check connection
 if ($conn->connect_error) {
